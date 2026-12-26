@@ -98,7 +98,7 @@ with tab1:
     ax.plot(thickness, np.exp(-mu * thickness))
     ax.plot(x, ratio, "ro")
     ax.set_xlabel("두께 x (cm)")
-    ax.set_ylabel("투과율 I/I₀")
+    ax.set_ylabel("투과율 $I/I_0$")
     ax.grid(alpha=0.3)
     st.pyplot(fig)
     plt.close(fig)
