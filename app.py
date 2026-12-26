@@ -109,10 +109,11 @@ with tab2:
     n = st.slider("투영 횟수", 2, 180, 90, key="n_proj")
     st.write(f"각도 간격: **{180 / n:.2f}°**")
     sino = project(phantom, n)
-    angle = st.select_slider(
+        angle = st.select_slider(
         "살펴볼 투영 각도",
         options=list(range(n)),
-        format_func=lambda i: f"{angles(n)[i]:.1f}°",
+        format_func=lambda i: f"{i * 180 / n:.1f}°",
+        key=f"angle_{n}",
     )
     show_images([("원본 단면", phantom, 0, 1, "gray")])
 
